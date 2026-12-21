@@ -1,79 +1,32 @@
-<h1 align="center">Hi there, I'm Yash Mahendra Bokade</h1>
+![Pixel-art sunset over a mountain lake, with birds crossing the sky and ripples in the water](assets/dusk.gif)
 
-<h3 align="center">Computer Engineer | Web & Software Developer</h3>
+# Yash Mahendra Bokade
 
-<p align="center">
-  Aiming to be a skilled developer, continuously enhancing my skills in modern frameworks to build efficient and scalable applications.
-</p>
+I’m a computer science student in Pune looking for a software development internship. I like building tools people can make their own, from a browser workspace with programmable widgets to a gallery you can navigate by scrolling.
 
----
+[Explore my portfolio](https://yash-bokade.github.io/) · [Email me](mailto:yash.mahendra.bokade@gmail.com)
 
-### Skills & Technologies
+## Selected projects
 
-**Programming Languages:**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
+### [Home Canvas](https://github.com/Yash-Bokade/infinite-newtab) · React, TypeScript
 
-**Web Frameworks & Libraries:**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat&logo=greensock&logoColor=white)
-*Motion.dev*
+A browser extension that turns each new tab into an infinite canvas. Arrange widgets, group them in containers or write a custom React component. The extension runs custom code in a sandbox and displays console output in the editor.
 
-**AI & Tools:**
-*Bolt.new, Antigravity (Google), Gemini-CLI, Claude, Kiro, Stitch, Jules*
+### [Mind Council](https://github.com/Yash-Bokade/ai_Emotion_Actions) · Next.js, Mistral AI
 
----
+What would fear and joy have to say about the same decision? Five agents respond to one question from different emotional perspectives. A sixth reads their replies and turns them into a single recommendation.
 
-### Featured Projects
+### [AwaySpot](https://github.com/Yash-Bokade/Awayspot) · Java, JSP, MySQL
 
-**Web Projects:**
-- **[Canvas newTab Extension](https://github.com/Yash-Bokade/infinite-newtab)**
-- **[Ai Council](https://github.com/Yash-Bokade/ai_Emotion_Actions)**
+For my internship project, I worked on a rental listing site. The home page uses JDBC to fetch rentals from MySQL and renders them as room cards with JSP.
 
-**Final year Project:**
-- **[SwardFall](https://github.com/Yash-Bokade/swordfall)**
+## [Interactive portfolio](https://yash-bokade.github.io/)
 
+Scroll down to **Projects**. The same gesture now moves the gallery sideways before continuing to the next slide. [See how React and GSAP handle the transition](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx).
 
-**Software Projects:**
-- **[Text to cliCommanda](https://github.com/Yash-Bokade/cliHelper)**
-- **[Python Micro Project](https://github.com/Yash-Bokade/Python-Project-Task-Management)**
+[![Live portfolio home page with Yash Bokade in bold black and white type and a scroll prompt](assets/portfolio.jpg)](https://yash-bokade.github.io/)
 
-**Internship Projects:**
-- **[IBase Internship Project](https://github.com/Yash-Bokade/Awayspot)**
+## Education
 
----
-
-### Education & Certifications
-
-**Education:**
-- **B.Tech CSE** | *DES Pune University*
--  **Diploma in Computer Engineering** | *Zeal Polytechnic Pune (2023-2026)*
-
-**Certifications:**
--  Introduction To UI/UX *(INFOSYS)*
--  Basics of Python *(INFOSYS)*
--  Web Development *(IBASE)*
--  AI With ML *(IBASE)*
-
----
-
-### Interests
--  Full-stack Development (MERN)
--  Software Development (Java | Kotlin)
--  Open Source Contribution
-
----
-
-### Let's Connect!
-
-<p align="left">
-<a href="https://linkedin.com/in/Yash-Mahendra-Bokade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Yash-Mahendra-Bokade" height="30" width="40" /></a>
-<a href="mailto:yash.mahendra.bokade@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="yash.mahendra.bokade@gmail.com" height="30" width="40" /></a>
-</p>
+- **B.Tech in Computer Science and Engineering** · DES Pune University
+- **Diploma in Computer Engineering** · Zeal Polytechnic, Pune · 2023–2026

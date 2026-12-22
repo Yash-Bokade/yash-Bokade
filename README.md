@@ -29,5 +29,14 @@ Five Mistral agents weigh the same decision from different emotional perspective
 
 ## More projects
 
-- **[Portfolio](https://yash-bokade.github.io/)** · Scroll from the [opening slide](assets/portfolio.jpg) into a horizontal project gallery built with [GSAP](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx).
-- **[Home Canvas](https://github.com/Yash-Bokade/infinite-newtab)** · Arrange widgets on a [custom new tab](assets/canvas.webp) or write your own React components and run them in a sandbox.
+### [Portfolio](https://yash-bokade.github.io/)
+
+Scroll from the opening slide into a horizontal project gallery built with [GSAP](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx).
+
+[![Screenshot of the interactive portfolio opening slide](assets/portfolio.jpg)](https://yash-bokade.github.io/)
+
+### [Home Canvas](https://github.com/Yash-Bokade/infinite-newtab)
+
+Arrange widgets on a custom new tab or write your own React components and run them in a sandbox.
+
+[![Screenshot of the Home Canvas new-tab dashboard and widgets](assets/canvas.webp)](https://github.com/Yash-Bokade/infinite-newtab)

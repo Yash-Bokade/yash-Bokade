@@ -22,12 +22,19 @@ Five Mistral agents weigh the same decision from different emotional perspective
 
 ![Entering a question in Mind Council about whether to build a browser extension or a web app](assets/mind-council.gif)
 
+## [Portfolio](https://yash-bokade.github.io/)
+
+I used [GSAP](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx) for slide transitions and built a horizontal gallery for my projects.
+
+[![Yash Bokade in black and white lettering on the first of five portfolio slides](assets/portfolio.jpg)](https://yash-bokade.github.io/)
+
+## [Home Canvas](https://github.com/Yash-Bokade/infinite-newtab)
+
+Arrange tasks, notes and shortcuts on a custom new tab. You can also write your own React widgets and run them in a sandbox.
+
+[![Home Canvas new tab with a clock, task list, search bar, sticky note and shortcuts to recent apps](assets/canvas.webp)](https://github.com/Yash-Bokade/infinite-newtab)
+
 ## Open source
 
 - **[Oply](https://github.com/Yash-Bokade/oply)** · I added [offline PDF watermarking](https://github.com/oply-dev/oply/pull/53) and [tools to crop, rotate and flip images](https://github.com/oply-dev/oply/pull/56).
 - **[CatyOS](https://github.com/CatyOS/CatyOS-website)** · I [matched the Artworks page background to the navigation bar](https://github.com/CatyOS/CatyOS-website/pull/87).
-
-## More projects
-
-- **[Portfolio](https://yash-bokade.github.io/)** · Scroll from the [opening slide](assets/portfolio.jpg) into a horizontal project gallery built with [GSAP](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx).
-- **[Home Canvas](https://github.com/Yash-Bokade/infinite-newtab)** · Arrange widgets on a [custom new tab](assets/canvas.webp) or write your own React components and run them in a sandbox.

@@ -1,60 +1,45 @@
-![Pixel art of a developer in a red hoodie and a cat watching a train pass through a rainy city. Birds cross the sunset on the second monitor.](assets/night-shift.gif)
+# ![Yash Bokade in pixel lettering beside a developer and a cat overlooking a rainy city](assets/night-shift.gif)
 
-# Yash Mahendra Bokade
+I’m **Yash Mahendra Bokade**, a computer science student in Pune looking for a **software development internship**. I use TypeScript and React to build interactive maps, robotics simulations and browser tools.
 
-I’m a computer science student in Pune looking for a **software development internship**. I build tools for the browser, from a robotics lab where you can wire a virtual rover to a dashboard that maps earthquakes and wildfires.
+[Portfolio](https://yash-bokade.github.io/) · [Projects](#projects) · [Email me](mailto:yash.mahendra.bokade@gmail.com)
 
-[Live portfolio](https://yash-bokade.github.io/) · [Email me](mailto:yash.mahendra.bokade@gmail.com)
+## Open source
 
-## Open source contributions
+**[Oply](https://github.com/Yash-Bokade/oply)** · I added [PDF watermarking](https://github.com/oply-dev/oply/pull/53 "Merged PR #53") and [image cropping, rotation and flipping](https://github.com/oply-dev/oply/pull/56 "Merged PR #56"). Both tools process files locally in the browser.
 
-![A pixel cat in a red scarf rides a coral Git branch over a moonlit skyline and rejoins the teal branch](assets/merge.gif)
+**[CatyOS](https://github.com/CatyOS/CatyOS-website)** · I [fixed a color mismatch](https://github.com/CatyOS/CatyOS-website/pull/87 "Merged PR #87") between the Artworks page and its navigation bar.
 
-- **[Oply](https://github.com/Yash-Bokade/oply)** · I added [offline PDF watermarking](https://github.com/oply-dev/oply/pull/53) and [image cropping, rotation and flipping](https://github.com/oply-dev/oply/pull/56). Both tools process files in the browser.
-- **[CatyOS](https://github.com/CatyOS/CatyOS-website)** · I [matched the Artworks page background and browser theme color to the navigation bar](https://github.com/CatyOS/CatyOS-website/pull/87).
+![A cat in a red scarf rides a Git branch across a moonlit skyline as two branches merge](assets/merge.gif)
 
-## Selected projects
+## Projects
 
-### [eye-osint](https://github.com/Yash-Bokade/eye-osint) · Next.js, TypeScript, OpenLayers
+### [eye-osint](https://github.com/Yash-Bokade/eye-osint)
 
-EYE maps natural event reports from NASA EONET and the USGS. Select a marker to find its report in the feed, or choose a report to center the map. If one source goes offline, the other stays available.
+EYE maps earthquakes and wildfires using reports from NASA EONET and the USGS. If one feed goes offline, the Next.js dashboard keeps the other visible on the OpenLayers map.
 
-[![EYE dashboard with a world map, category totals and a feed of earthquake reports](assets/eye.webp)](https://github.com/Yash-Bokade/eye-osint)
+[![EYE dashboard beside a pixel-art satellite orbiting Earth. Open the full dashboard screenshot.](assets/orbit.gif)](assets/eye.webp)
 
-### [RoboSim](https://github.com/Yash-Bokade/RoboSim) · React, Three.js, Rapier
+### [RoboSim](https://github.com/Yash-Bokade/RoboSim)
 
-Build a robot, wire its circuits and run a program in the browser. Start with **Scout 01** to spin the wheels, then try **Obstacle stop** to control the motors using an ultrasonic sensor.
+RoboSim pairs Three.js with Rapier to simulate robots in the browser. Change the power to one motor on [Scout 01](assets/rover.webp) and run the simulation to see how the rover turns.
 
-[![Pixel-art rover rolls along a glowing circuit track beneath a ringed planet, sending out sensor waves](assets/scout.gif)](https://github.com/Yash-Bokade/RoboSim)
+![A pixel-art rover sends out sensor waves on a circuit track beneath a ringed planet](assets/scout.gif)
 
-<details>
-<summary>See the Scout 01 assembly render</summary>
+### Web apps and portfolio
 
-![Scout 01 with two wheels, a controller board and a front-mounted ultrasonic sensor](assets/rover.webp)
+![Three monitors show Mind Council, my portfolio and Home Canvas. A question appears on the first screen as a cat naps on the desk.](assets/workbench.gif)
 
-</details>
+**[Mind Council](https://github.com/Yash-Bokade/ai_Emotion_Actions)** · Five Mistral agents answer the same question from different emotional perspectives. A sixth combines their advice. [Watch the prompt demo](assets/mind-council.gif)
 
-### [Mind Council](https://github.com/Yash-Bokade/ai_Emotion_Actions) · Next.js, Mistral AI
+**[Interactive portfolio](https://yash-bokade.github.io/)** · Scroll from the [opening slide](assets/portfolio.jpg) to Projects. The gallery moves sideways until you reach the last project. [See the GSAP code](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx)
 
-Would fear and joy give you the same advice? Five AI agents consider one question from different emotional perspectives. A sixth combines their replies into a recommendation.
-
-[![Typing “Should I build a browser extension or a web app?” into Mind Council’s question field above a set of suggested prompts](assets/mind-council.gif)](https://github.com/Yash-Bokade/ai_Emotion_Actions)
-
-### [Interactive portfolio](https://yash-bokade.github.io/) · React, GSAP
-
-Scroll down to **Projects**. The gallery moves sideways until the last project comes into view, then scrolling takes you to the next section. [See the scroll handler](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx).
-
-[![Portfolio landing page with Yash Bokade in contrasting black and white type and a scroll prompt](assets/portfolio.jpg)](https://yash-bokade.github.io/)
-
-### [Home Canvas](https://github.com/Yash-Bokade/infinite-newtab) · React, TypeScript
-
-A new tab you can program. Arrange a clock, notes and shortcuts on an infinite canvas, or write your own React widget. Custom code runs in a sandbox, with console output in the editor.
-
-[![Home Canvas extension showing a clock, task list, purple quote widget, search bar and app shortcuts on a dark grid](assets/canvas.webp)](https://github.com/Yash-Bokade/infinite-newtab)
+**[Home Canvas](https://github.com/Yash-Bokade/infinite-newtab)** · Turn a new tab into a workspace. Arrange widgets or write your own React components and run them in a sandbox. [View the dashboard](assets/canvas.webp)
 
 ## Education
 
-- **B.Tech in Computer Science and Engineering** · DES Pune University
-- **Diploma in Computer Engineering** · Zeal Polytechnic, Pune · 2023–2026
+**B.Tech in Computer Science and Engineering** · DES Pune University
 
-![A flock of birds flies over a mountain lake as the setting sun reflects on the water, echoing the scene on the desk monitor above](assets/dusk.gif)
+**Diploma in Computer Engineering** · Zeal Polytechnic, Pune · 2023–2026
+
+![The red-scarf cat watches birds cross a mountain lake at sunset, echoing the scene on the desk monitor above](assets/dusk.gif)

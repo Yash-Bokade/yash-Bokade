@@ -2,17 +2,37 @@
 
 # Yash Mahendra Bokade
 
-I’m a computer science student in Pune looking for a **software development internship**. I build browser tools and interactive websites. My favorite part is giving people control over how an interface works, right down to writing their own widgets.
+I’m a computer science student in Pune looking for a **software development internship**. I build tools for the browser, from a robotics lab where you can wire a virtual rover to a dashboard that maps earthquakes and wildfires.
 
 [Live portfolio](https://yash-bokade.github.io/) · [Email me](mailto:yash.mahendra.bokade@gmail.com)
 
+## Open source contributions
+
+![A pixel cat in a red scarf rides a coral Git branch over a moonlit skyline and rejoins the teal branch](assets/merge.gif)
+
+- **[Oply](https://github.com/Yash-Bokade/oply)** · I added [offline PDF watermarking](https://github.com/oply-dev/oply/pull/53) and [image cropping, rotation and flipping](https://github.com/oply-dev/oply/pull/56). Both tools process files in the browser.
+- **[CatyOS](https://github.com/CatyOS/CatyOS-website)** · I [matched the Artworks page background and browser theme color to the navigation bar](https://github.com/CatyOS/CatyOS-website/pull/87).
+
 ## Selected projects
 
-### [Home Canvas](https://github.com/Yash-Bokade/infinite-newtab) · React, TypeScript
+### [eye-osint](https://github.com/Yash-Bokade/eye-osint) · Next.js, TypeScript, OpenLayers
 
-A new tab you can program. Arrange a clock, notes and shortcuts on an infinite canvas, or write your own React widget. Custom code runs in a sandbox, with console output in the editor.
+EYE maps natural event reports from NASA EONET and the USGS. Select a marker to find its report in the feed, or choose a report to center the map. If one source goes offline, the other stays available.
 
-[![Home Canvas extension showing a clock, task list, purple quote widget, search bar and app shortcuts on a dark grid](assets/canvas.webp)](https://github.com/Yash-Bokade/infinite-newtab)
+[![EYE dashboard with a world map, category totals and a feed of earthquake reports](assets/eye.webp)](https://github.com/Yash-Bokade/eye-osint)
+
+### [RoboSim](https://github.com/Yash-Bokade/RoboSim) · React, Three.js, Rapier
+
+Build a robot, wire its circuits and run a program in the browser. Start with **Scout 01** to spin the wheels, then try **Obstacle stop** to control the motors using an ultrasonic sensor.
+
+[![Pixel-art rover rolls along a glowing circuit track beneath a ringed planet, sending out sensor waves](assets/scout.gif)](https://github.com/Yash-Bokade/RoboSim)
+
+<details>
+<summary>See the Scout 01 assembly render</summary>
+
+![Scout 01 with two wheels, a controller board and a front-mounted ultrasonic sensor](assets/rover.webp)
+
+</details>
 
 ### [Mind Council](https://github.com/Yash-Bokade/ai_Emotion_Actions) · Next.js, Mistral AI
 
@@ -26,11 +46,11 @@ Scroll down to **Projects**. The gallery moves sideways until the last project c
 
 [![Portfolio landing page with Yash Bokade in contrasting black and white type and a scroll prompt](assets/portfolio.jpg)](https://yash-bokade.github.io/)
 
-### [AwaySpot](https://github.com/Yash-Bokade/Awayspot) · Java, JSP, MySQL
+### [Home Canvas](https://github.com/Yash-Bokade/infinite-newtab) · React, TypeScript
 
-For my internship, I worked on a rental site with separate dashboards for hosts and guests. The home page uses JDBC to fetch listings from MySQL and displays room cards with availability and hourly rates.
+A new tab you can program. Arrange a clock, notes and shortcuts on an infinite canvas, or write your own React widget. Custom code runs in a sandbox, with console output in the editor.
 
-[![Local preview of AwaySpot’s purple host sign-in page with a registration link](assets/awayspot.webp)](https://github.com/Yash-Bokade/Awayspot)
+[![Home Canvas extension showing a clock, task list, purple quote widget, search bar and app shortcuts on a dark grid](assets/canvas.webp)](https://github.com/Yash-Bokade/infinite-newtab)
 
 ## Education
 

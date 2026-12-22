@@ -1,79 +1,33 @@
-<h1 align="center">Hi there, I'm Yash Mahendra Bokade</h1>
+# Yash Bokade
 
-<h3 align="center">Computer Engineer | Web & Software Developer</h3>
+I build browser tools with TypeScript and React. I study computer science at DES Pune University and I’m looking for a **software development internship**.
 
-<p align="center">
-  Aiming to be a skilled developer, continuously enhancing my skills in modern frameworks to build efficient and scalable applications.
-</p>
+[Portfolio](https://yash-bokade.github.io/) · [Open source](#open-source) · [Email me](mailto:yash.mahendra.bokade@gmail.com)
 
----
+## [RoboSim](https://github.com/Yash-Bokade/RoboSim)
 
-### Skills & Technologies
+Wire a robot and test it in a 3D simulator built with Three.js and Rapier. On Scout 01, slow down one wheel to steer the rover.
 
-**Programming Languages:**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
+[![The camera rotates around Scout 01 in RoboSim, showing its Arduino board, ultrasonic sensor and two drive wheels](assets/rover-orbit.webp)](assets/robosim.webp)
 
-**Web Frameworks & Libraries:**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat&logo=greensock&logoColor=white)
-*Motion.dev*
+## [eye-osint](https://github.com/Yash-Bokade/eye-osint)
 
-**AI & Tools:**
-*Bolt.new, Antigravity (Google), Gemini-CLI, Claude, Kiro, Stitch, Jules*
+Filter earthquakes and wildfires on an OpenLayers map. EYE loads NASA EONET and USGS reports independently so you can keep using one feed if the other goes offline.
 
----
+[![EYE filters 52 reports down to 17 fire reports and zooms into North America](assets/eye-filter.gif)](assets/eye.webp)
 
-### Featured Projects
+## [Mind Council](https://github.com/Yash-Bokade/ai_Emotion_Actions)
 
-**Web Projects:**
-- **[Canvas newTab Extension](https://github.com/Yash-Bokade/infinite-newtab)**
-- **[Ai Council](https://github.com/Yash-Bokade/ai_Emotion_Actions)**
+Five Mistral agents weigh the same decision from different emotional perspectives. A sixth combines their advice into one recommendation.
 
-**Final year Project:**
-- **[SwardFall](https://github.com/Yash-Bokade/swordfall)**
+![Entering a question in Mind Council about whether to build a browser extension or a web app](assets/mind-council.gif)
 
+## Open source
 
-**Software Projects:**
-- **[Text to cliCommanda](https://github.com/Yash-Bokade/cliHelper)**
-- **[Python Micro Project](https://github.com/Yash-Bokade/Python-Project-Task-Management)**
+- **[Oply](https://github.com/Yash-Bokade/oply)** · I added [offline PDF watermarking](https://github.com/oply-dev/oply/pull/53) and [tools to crop, rotate and flip images](https://github.com/oply-dev/oply/pull/56).
+- **[CatyOS](https://github.com/CatyOS/CatyOS-website)** · I [matched the Artworks page background to the navigation bar](https://github.com/CatyOS/CatyOS-website/pull/87).
 
-**Internship Projects:**
-- **[IBase Internship Project](https://github.com/Yash-Bokade/Awayspot)**
+## More projects
 
----
-
-### Education & Certifications
-
-**Education:**
-- **B.Tech CSE** | *DES Pune University*
--  **Diploma in Computer Engineering** | *Zeal Polytechnic Pune (2023-2026)*
-
-**Certifications:**
--  Introduction To UI/UX *(INFOSYS)*
--  Basics of Python *(INFOSYS)*
--  Web Development *(IBASE)*
--  AI With ML *(IBASE)*
-
----
-
-### Interests
--  Full-stack Development (MERN)
--  Software Development (Java | Kotlin)
--  Open Source Contribution
-
----
-
-### Let's Connect!
-
-<p align="left">
-<a href="https://linkedin.com/in/Yash-Mahendra-Bokade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Yash-Mahendra-Bokade" height="30" width="40" /></a>
-<a href="mailto:yash.mahendra.bokade@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="yash.mahendra.bokade@gmail.com" height="30" width="40" /></a>
-</p>
+- **[Portfolio](https://yash-bokade.github.io/)** · Scroll from the [opening slide](assets/portfolio.jpg) into a horizontal project gallery built with [GSAP](https://github.com/Yash-Bokade/Yash-Bokade.github.io/blob/main/src/Components/Portfolio.jsx).
+- **[Home Canvas](https://github.com/Yash-Bokade/infinite-newtab)** · Arrange widgets on a [custom new tab](assets/canvas.webp) or write your own React components and run them in a sandbox.
